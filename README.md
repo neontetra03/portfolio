@@ -1,8 +1,3 @@
-# portfolio
-
-# Purpose
-An ongoing repository of projects and skills.
-
 # About Me
 I am currently in the Mechanical Engineering program at Washington State University, Tri-Cities campus. As a third-year student, I have completed all general studies requirements. 
 
