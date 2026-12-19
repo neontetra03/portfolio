@@ -1,5 +1,5 @@
 # About Me
-
+I've wanted to be an engineer since the first time I soldered an LED into a circuit board. My core motivators are cultivating ingenuity and a relentless pursuit of knowledge. 
 
 # Education
 I am currently enrolled in the Mechanical Engineering program at Washington State University, Tri-Cities campus. As a third-year student, I have completed all general studies requirements and maintained a cumulative 3.75+ GPA.
