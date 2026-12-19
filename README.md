@@ -1,11 +1,11 @@
 # portfolio
 
-Purpose
+# Purpose
 An ongoing repository of projects and skills.
 
-About Me
+# About Me
 I am a Mechanical Engineering student
 
-Authorship
+# Authorship
 All work is my own unless indicated otherwise in the content. 
 Any collaborative projects featured here are the product of my technical skillset and closely reviewed peer input.
