@@ -1,0 +1,114 @@
+
+
+\documentclass[12pt]{article}
+\usepackage[margin=0.75in]{geometry}
+% \usepackage{setspace}
+% \singlespacing
+\usepackage{parskip}
+% Paragraph spacing
+\usepackage{enumitem}
+% Removes extra space before, inside, and after all lists
+\setlist[itemize]{nosep, topsep=0pt, partopsep=0pt} % Restricted to itemize so biblatex doesn't crash
+\setlist[enumerate]{nosep, topsep=0pt, partopsep=0pt}
+\usepackage{amsmath}
+\usepackage{amssymb} % math symbols
+\usepackage{graphicx} % images
+% \usepackage{booktabs}
+% \usepackage[none]{hyphenat} % removes autohyphenation
+\usepackage{xcolor} % colors for graphs or visuals
+\usepackage{soul} % highlighting text
+% \usepackage{siunitx}
+\usepackage[style=numeric]{biblatex}
+\addbibresource{../refs.bib}
+% \usepackage[numbers]{natbib}
+\usepackage{spverbatim} % wraps text
+\usepackage{pdfpages}
+
+\usepackage{float} % anchors images
+\usepackage{wrapfig} % wrapping text around figures
+% \usepackage{bookmark} % improves PDF outline handling
+\usepackage{titling}
+\usepackage[hidelinks]{hyperref}
+
+\setlength{\abovecaptionskip}{2pt}
+\setlength{\belowcaptionskip}{0pt}
+
+
+% TABLE TEMPLATE
+% \begin{tabular}{ l c r }
+%   Left Column & Centered Column & Right Column \\
+%   \hline
+%   Row 1, Cell 1 & Row 1, Cell 2 & Row 1, Cell 3 \\
+%   Row 2, Cell 1 & Row 2, Cell 2 & Row 2, Cell 3 \\
+% \end{tabular}
+
+% IMAGE TEMPLATE
+
+% \begin{figure}[h]
+%   \centering
+%   \includegraphics[width=0.65\linewidth]{activityI_formulas.png}
+%   \caption{Formulas to reproduce.}
+%   \label{fig:formulas}
+% \end{figure}
+
+% \begin{figure}[htbp]
+%   \centering
+%     \begin{subfigure}[b]{0.3\textwidth}
+%         \centering
+%         \includegraphics[width=\linewidth]{hw11_w1.png}
+%         \caption*{$\omega_1$ vs. $t$}
+%     \end{subfigure}\hfill
+%     \begin{subfigure}[b]{0.3\textwidth}
+%         \centering
+%         \includegraphics[width=\linewidth]{hw11_w2.png}
+%         \caption*{$\omega_2$ vs. $t$}
+%     \end{subfigure}\hfill
+%     \begin{subfigure}[b]{0.3\textwidth}
+%         \centering
+%         \includegraphics[width=\linewidth]{hw11_w3.png}
+%         \caption*{$\omega_3$ vs. $t$}
+%     \end{subfigure}
+
+\title{\vspace*{-3em}\textbf{Discussion 1}}
+\author{$\curlyeqprec~Toma~Ara~\curlyeqsucc$}
+\date{\today}
+
+\begin{document}
+\raggedright
+\sloppy
+
+\maketitle
+
+\subsection*{Part I}
+I've been researching the ``AI Slop'' phenomenon in context of ``Too Much Stuff''.
+Aside from eroding the critical thought process, modern LLMs detract from human efforts via high volume output. The linked article by the \href{https://mediapool.hm.edu/media/fk10/fk10_lokal/relaunch_3/masterstudiengaenge_1/hrm/eignungspruefung/why-people-create-ai-workslop-and-how-to-stop-it-EBSCO-FullText-01_30_2026.pdf}{Harvard Business Review Article} highlights how using LLMs to produce an illusion of workplace productivity is an unsustainable practice.
+\subsection*{Part II}
+I liked the comparison of care and utility in the Chapter 3 reading about Ethics.\cite{textbook_ch3}
+
+I don't support the Plain Writing Act in technical writing as described in Chapter 1.\cite{textbook_ch1}
+Documents addressed to the general public should be easy to interpret, but are we really asking highly educated researchers to``dumb down'' their results?
+
+I do support emphasis on design, especially as a tool to visually summarize the content.\cite{textbook_ch1}
+For example, Accessible Color coding can guide the reader to understand how different sections of a report connect to the data in a plot.
+
+Aristotle describes virtue as a mean between two vices.\cite{textbook_ch3}
+Every choice is the result of careful consideration to balance conflicting interests.
+I understand this new perspective in terms of why someone might use an LLM in place of their own work.
+\begin{itemize}
+\item{The vice of excess is the worker's natural response to the all consuming capitalist push for ``more'' productivity.
+This is illustrated by the heavily corporate theme attached to this academic course.
+Even unpaid students are not free to pursue education for the sake of knowledge alone.
+}
+\item{The vice of defect is the unpredictable nature of human creativity.
+Regardless of the board of directors' quarterly projections for growth, true innovation depends on growing passion over time.
+Therefore, an average worker might turn to AI slop as a rational, ethical solution to bridging the gap.
+Unfortunately, the increasing volume of AI-generated content can lead to a devaluation of human effort and creativity. \cite{ai_slop_article}
+}
+\end{itemize}
+I also learned the act of downloading an image to a personal computer is considered a violation of copyright law even without further distribution.
+\small
+\printbibliography
+
+\includepdf[pages=-, width=\paperwidth]{why-people-create-ai-workslop-and-how-to-stop-it-EBSCO-FullText-01_30_2026.pdf}
+
+\end{document}
