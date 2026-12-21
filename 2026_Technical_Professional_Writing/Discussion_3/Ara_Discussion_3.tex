@@ -1,0 +1,82 @@
+\documentclass[12pt]{article}
+\usepackage[letterpaper,margin=0.75in]{geometry}
+% \usepackage[margin=1in]{geometry}
+% \usepackage[T1]{fontenc}
+\usepackage{graphicx}
+    \pagestyle{empty}
+\usepackage{hyperref}
+\usepackage{spverbatim}
+\usepackage{pdfpages}
+\usepackage{enumitem} % for lists
+    \setlist{nosep} % removes space between items in all lists
+\usepackage{setspace}
+    \setstretch{1.15}
+\usepackage{xcolor} % colors for graphs or visuals
+\usepackage{soul} % highlighting text
+
+\usepackage[style=numeric]{biblatex}
+\addbibresource{../refs.bib}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+
+\newlength{\memolabelwidth}
+\setlength{\memolabelwidth}{0.9in}
+
+\usepackage{titlesec}
+    \titleformat{\section}
+    {\bfseries}
+    {\thesection}{1.5em}{}
+    \titlespacing*{\section}{0pt}{0.7ex}{0.5ex}
+
+\begin{document}
+% --- MEMO HEADER ---
+\noindent
+\begin{minipage}[c]{\dimexpr\linewidth-1in\relax}
+\vspace{0.5em}
+\noindent
+\begin{tabular}{@{}p{\memolabelwidth}@{}p{\dimexpr\linewidth-\memolabelwidth\relax}@{}}
+    {\Large\bfseries MEMO} \\
+    \\
+    \textbf{To:} & English 402 Course Participants \\
+    \textbf{From:} & Toma Ara \\
+    \textbf{Date:} & \today \\
+    \textbf{Subject:} & Discussion 2
+\end{tabular}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{1in}
+    \includegraphics[width=\linewidth]{../Templates/logo.jpg}
+\end{minipage}%
+\par\vspace{0.5em}
+\hrule
+\vspace{1em}
+\raggedright\sloppy
+% --- BODY ---
+
+\section*{Part II: Technical Descriptions}
+\subsection*{Three Interesting Things}
+    \begin{itemize}[label={}]
+        \item{
+        }
+        \item{
+        }
+        \item{
+        }
+    \end{itemize}
+\subsection*{Two Applications}
+    \begin{itemize}[label={}]
+        \item{
+        }
+        \item{
+        }
+    \end{itemize}
+\subsection*{One New Piece of Information}
+    \begin{itemize}[label={}]
+        \item{
+        }
+    \end{itemize}
+% --- REFERENCES ---
+\small
+\printbibliography
+\end{document}

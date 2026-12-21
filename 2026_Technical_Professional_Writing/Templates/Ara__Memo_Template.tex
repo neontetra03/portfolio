@@ -1,0 +1,75 @@
+\documentclass[12pt]{article}
+\usepackage[letterpaper,margin=0.75in]{geometry}
+% \usepackage[margin=1in]{geometry}
+% \usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\pagestyle{empty}
+\usepackage{hyperref}
+\usepackage{spverbatim}
+\usepackage{pdfpages}
+
+\usepackage{setspace}
+\setstretch{1.15}
+
+\usepackage{xcolor} % colors for graphs or visuals
+\usepackage{soul} % highlighting text
+
+% \usepackage[style=numeric]{biblatex}
+% \addbibresource{../refs.bib}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.25em}
+
+\newlength{\memolabelwidth}
+\setlength{\memolabelwidth}{0.9in}
+
+\usepackage{titlesec}
+\titleformat{\section}
+  {\bfseries}
+  {\thesection}{1.5em}{}
+\titlespacing*{\section}{0pt}{0.7ex}{0.5ex}
+
+\begin{document}
+
+\noindent
+
+\begin{minipage}[c]{\dimexpr\linewidth-1in\relax}
+\vspace{0.5em}
+\noindent
+\begin{tabular}{@{}p{\memolabelwidth}@{}p{\dimexpr\linewidth-\memolabelwidth\relax}@{}}
+    {\Large\bfseries MEMO} \\
+    \\
+    \textbf{To:} & English 402 Course Participants \\
+    \textbf{From:} & Toma Ara \\
+    \textbf{Date:} & \today \\
+    \textbf{Subject:} & Introductions
+\end{tabular}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{1in}
+    \includegraphics[width=\linewidth]{logo.jpg}
+\end{minipage}%
+
+
+\par\vspace{0.5em}
+\hrule
+\vspace{1em}
+
+I am writing to introduce myself as a third year Mechanical Engineering student at the Tri-Cities campus.
+
+\section*{Major and Interests}
+I've wanted to be an engineer since the first time I soldered an LED into a circuit board. My core motivators are cultivating ingenuity and a relentless pursuit of knowledge.
+
+\section*{Winter Semester}
+My primary goal is substantial improvement to my qualitative analysis skillset. Aside from the textbook, I'm also referencing the Technical Documentation Style Guide from NASA to improve how I communicate about my findings with a non-technical audience.
+
+\section*{Schedule}
+In my experience, maintaining a consistent work-life balance takes practice and requires habitual reinforcement. For this reason, I've chosen to concentrate my availability to a 5-hour block between 10am-2pm daily. Per the course syllabus, this comes out to 40 hours weekly for the Crimson Gray Corporation.
+
+\section*{Collaboration}
+My independent work style is to earn the highest marks possible by thoroughly learning the material. As a team member, I encourage my peers to explore their ingenuity first and foremost. However, I'm prone to taking on extra responsibilities if I notice low effort (or blatant AI use) on my teammates' part. If I continue this pattern, I will end up with coworkers who happily take credit for my work and reap the benefits of my labor. For this course, I will contribute my best caliber work to further a shared vision, but I won't overstep my role for a better grade.
+
+\section*{Conclusion}
+I'm crossing my fingers for a cozy, snowy winter session, but looking forward to building new skills and connections in the meantime!
+
+\end{document}

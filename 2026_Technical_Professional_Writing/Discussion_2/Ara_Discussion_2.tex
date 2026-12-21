@@ -1,0 +1,125 @@
+\documentclass[12pt]{article}
+\usepackage[letterpaper,margin=0.75in]{geometry}
+% \usepackage[margin=1in]{geometry}
+% \usepackage[T1]{fontenc}
+\usepackage{graphicx}
+    \pagestyle{empty}
+\usepackage{hyperref}
+\usepackage{spverbatim}
+\usepackage{pdfpages}
+\usepackage{enumitem} % for lists
+    \setlist{nosep} % removes space between items in all lists
+\usepackage{setspace}
+    \setstretch{1.15}
+\usepackage{xcolor} % colors for graphs or visuals
+\usepackage{soul} % highlighting text
+
+\usepackage[style=numeric]{biblatex}
+\addbibresource{../refs.bib}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+
+\newlength{\memolabelwidth}
+\setlength{\memolabelwidth}{0.9in}
+
+\usepackage{titlesec}
+    \titleformat{\section}
+    {\bfseries}
+    {\thesection}{1.5em}{}
+    \titlespacing*{\section}{0pt}{0.7ex}{0.5ex}
+
+\begin{document}
+
+\noindent
+
+\begin{minipage}[c]{\dimexpr\linewidth-1in\relax}
+\vspace{0.5em}
+\noindent
+\begin{tabular}{@{}p{\memolabelwidth}@{}p{\dimexpr\linewidth-\memolabelwidth\relax}@{}}
+    {\Large\bfseries MEMO} \\
+    \\
+    \textbf{To:} & English 402 Course Participants \\
+    \textbf{From:} & Toma Ara \\
+    \textbf{Date:} & \today \\
+    \textbf{Subject:} & Discussion 2
+\end{tabular}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{1in}
+    \includegraphics[width=\linewidth]{../Templates/logo.jpg}
+\end{minipage}%
+
+
+\par\vspace{0.5em}
+\hrule
+\vspace{1em}
+\raggedright\sloppy
+% I am writing to introduce myself as a third year Mechanical Engineering student at the Tri-Cities campus.
+\section*{Part I: Comparison of Adaptive Explanation Strategies}
+    \noindent
+I watched the WIRED series titled ``Harvard Professor Explains Algorithms in 5 Levels of Difficulty'' to compare the different approaches to communication. \cite{wired_5levels}
+
+\begin{minipage}[t]{0.48\textwidth}
+    \raggedright
+    \href{https://youtu.be/fkIvmfqX-t0?t=628}{%
+        \includegraphics[width=\linewidth]{videoframe_7756.png}%
+    }
+    For this interview, Professor Mahan (Speaker) begins the conversation with an open-ended question to gauge the college student's knowledge level.
+    This feedback opens an opportunity to correct misconceptions using relevant analogies.
+    It seems the speaker expects the student to have some awareness of the topic, but not any working knowledge.
+    Finally, the speaker imparts new information and checks for understanding before concluding the interview.
+\end{minipage}%
+\hfill
+\noindent
+\begin{minipage}[t]{0.48\textwidth}
+    \raggedright
+    \href{https://youtu.be/fkIvmfqX-t0?t=1122}{%
+        \includegraphics[width=\linewidth]{videoframe_9175.png}%
+    }
+
+    The speaker begins with the expert segment by allowing him to introduce the topic to the audience.
+    This indicates the speaker views his local audience, the expert, as a peer.
+    Instead of asking follow-up questions about the expert's own knowledge, the speaker prompts the expert to explain further.
+    In the fifth level of difficulty, the speaker (an expert) facilitates a sample conversation between peers for the audience to guage complexity.
+    I believe this is the goal for most workplace interaction about technical subjects.
+\end{minipage}
+\section*{Part II: ``Too Much Stuff'' Topic}
+The term ``workslop'' is difficult to describe but hard to miss.
+Instead of improving productivity, improper use of AI tools in the workplace prevents efficient use of productive hours
+
+Supervisors are level 5 (expert) with the Client's problem, but they are closer to level 3 (college students) in regards to the solution.
+The team tasked with producing that solution is level 4-5 (graduate student, expert) depending on experience.
+However, improper AI usage reduces everyone to level 1 (toddler) communication.
+
+\bigskip
+
+\textbf{How counterproductive workslop negatively impacts all levels of Crimson Gray:}
+
+\begin{small}
+\begin{enumerate}
+    \item The \textbf{Client} requests a consulation about their problem.
+    They need a logical approach and trust the Corporation to provide a relevant, useful solution.
+    \item The \textbf{Supervisor} requests a complete report from their Subordinates.
+    They expect to receive the product of carefully curated the skills and expertise.
+    The Supervisor may use an AI tool to generate an outline that looks great but isn't useful.
+    \item The Colleagues and \textbf{Team} members request each other's support in solving the problem.
+    They receive an evenly distributed portion of the workload.
+    The team may be confused about the Client's problem and use and AI tool to generate a plan.
+    \item The \textbf{Subordinates} submit a report to the Supervisor.
+    Both parties are under a social contract to assume the work is completed and productive.
+    The report may be too long for human comprehension and require AI tools to parse real meaning.
+    \item The Supervisor delivers an end product to the Client.
+    If the client receives workslop, they may not understand that the solution to their problem is not actually there.
+    Over time, failed implementations erode the Client $\rightarrow$ Supervisor $\rightarrow$ Team $\rightarrow$ Peer relationship.
+\end{enumerate}
+\end{small}
+In order to prevent this cycle, we must empower employees to reject improper AI use on a company-wide level.
+I would reccomend adapting the workflow by presenting specific prompts, document templates or AI-rule-sets to immediately reverse the identified issues.
+Supervisors can use these resources to quickly grasp whether their team delivered a truly complete project.
+Employees would be better equipped to reject workslop and understand the outcome of substituting vs. enhancing their own work with this new technology.
+
+Would you consider implementing more extreme measures such as prohibiting communication based roles from using generative AI at all?
+\small
+\printbibliography
+\end{document}
