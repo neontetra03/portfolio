@@ -1,5 +1,8 @@
+
 \documentclass[12pt]{article}
+% --- TYPOGRAPHY ---
 \usepackage[letterpaper,margin=0.75in]{geometry}
+% --- ALIGNMENT ---
 % \usepackage[margin=1in]{geometry}
 % \usepackage[T1]{fontenc}
 \usepackage{graphicx}
@@ -7,76 +10,93 @@
 \usepackage{hyperref}
 \usepackage{spverbatim}
 \usepackage{pdfpages}
+% --- ACCESS ---
 \usepackage{enumitem} % for lists
-    \setlist{nosep} % removes space between items in all lists
+    % \setlist{nosep} % removes space between items in all lists
 \usepackage{setspace}
     \setstretch{1.15}
 \usepackage{xcolor} % colors for graphs or visuals
 \usepackage{soul} % highlighting text
-
+% --- CITATIONS ---
 \usepackage[style=numeric]{biblatex}
 \addbibresource{../refs.bib}
-
+% --- HEADINGS SPACING ---
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0.5em}
 
 \newlength{\memolabelwidth}
 \setlength{\memolabelwidth}{0.9in}
-
+% --- HEADINGS---
 \usepackage{titlesec}
     \titleformat{\section}
     {\bfseries}
     {\thesection}{1.5em}{}
     \titlespacing*{\section}{0pt}{0.7ex}{0.5ex}
 
-\begin{document}
-% --- MEMO HEADER ---
-\noindent
-\begin{minipage}[c]{\dimexpr\linewidth-1in\relax}
-\vspace{0.5em}
-\noindent
-\begin{tabular}{@{}p{\memolabelwidth}@{}p{\dimexpr\linewidth-\memolabelwidth\relax}@{}}
-    {\Large\bfseries MEMO} \\
-    \\
-    \textbf{To:} & English 402 Course Participants \\
-    \textbf{From:} & Toma Ara \\
-    \textbf{Date:} & \today \\
-    \textbf{Subject:} & Discussion 2
-\end{tabular}
-\end{minipage}
-\hfill
-\begin{minipage}[c]{1in}
-    \includegraphics[width=\linewidth]{../Templates/logo.jpg}
-\end{minipage}%
-\par\vspace{0.5em}
-\hrule
-\vspace{1em}
-\raggedright\sloppy
-% --- BODY ---
+    \titleformat{\subsection}
+    {\bfseries}
+    {\thesection}{1.25em}{}
+    \titlespacing*{\subsection}{0pt}{0.25ex}{0.25ex}
 
-\section*{Part II: Technical Descriptions}
+    \titleformat{\subsubsection}
+    {\bfseries}
+    {\thesection}{1.0em}{}
+    \titlespacing*{\subsubsection}{0pt}{0.25ex}{0.5ex}
+
+\begin{document}
+% % --- MEMO HEADER ---
+% \noindent
+% \begin{minipage}[c]{\dimexpr\linewidth-1in\relax}
+% \vspace{0.5em}
+% \noindent
+% \begin{tabular}{@{}p{\memolabelwidth}@{}p{\dimexpr\linewidth-\memolabelwidth\relax}@{}}
+%     {\Large\bfseries MEMO} \\
+%     \\
+%     \textbf{To:} & English 402 Course Participants \\
+%     \textbf{From:} & Toma Ara \\
+%     \textbf{Date:} & \today \\
+%     \textbf{Subject:} & Discussion 3
+% \end{tabular}
+% \end{minipage}
+% \hfill
+% \begin{minipage}[c]{1in}
+%     \includegraphics[width=\linewidth]{../Templates/logo.jpg}
+% \end{minipage}%
+% \par\vspace{0.5em}
+% \hrule
+% \vspace{1em}
+% \raggedright\sloppy
+% --- BODY ---
+I read the combined technical descriptions from Yamaha on Acoustic Guitars. \cite{yamaha}
+% \section*{Part II: Technical Descriptions}
 \subsection*{Three Interesting Things}
     \begin{itemize}[label={}]
-        \item{
+        \item{The ``Trivia'' section at end for avid readers was a nice touch.
+        This could have been a slider heading section, but the writers prioritized their audience's need for answers over engagement metrics.
         }
-        \item{
+        \item{Experiments 1-3 reflect careful consideration.
+        Only a very specific audience would care to source a lidless wooden box, find urethane board and assemble the structure only to hear a slight difference in tone.
+        For the right reader, I can see how this endears the ``Yamaha'' brand.
         }
-        \item{
+        \item{I noticed the effort to engage a plain language audience as discussed in Chapter 1.
+        The writers used leading questions like ``Why do the spaces between frets grow narrower down the neck?'' to effectively guide the reader's attention.
         }
     \end{itemize}
 \subsection*{Two Applications}
     \begin{itemize}[label={}]
-        \item{
+        \item{I would apply these concepts to my own writing by implementing progressive vocabulary.
+        Yamaha structured the flow to increase in complexity as the reader gains the knowledge.
         }
-        \item{
+        \item{I would also push the specificity factor beyond the norm.
+        After all, the only people willing to read a technical description are the same group who would appreciate a highly catered experience.
         }
     \end{itemize}
 \subsection*{One New Piece of Information}
     \begin{itemize}[label={}]
-        \item{
+        \item{The spaces between frets on an acoustic guitar's neck are spaced to raise the pitch by one semitone, according to the general physics relationship between frequency and theoretical string length.
         }
     \end{itemize}
 % --- REFERENCES ---
-\small
+% \small
 \printbibliography
 \end{document}
