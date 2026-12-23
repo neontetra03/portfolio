@@ -1,0 +1,118 @@
+\documentclass[12pt]{article}
+% --- TYPOGRAPHY ---
+\usepackage[letterpaper,margin=0.75in]{geometry}
+% --- ALIGNMENT ---
+% \usepackage[margin=1in]{geometry}
+% \usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\graphicspath{{./}{../../Graphics/}}
+    \pagestyle{empty}
+\usepackage{hyperref}
+\usepackage{bookmark}
+\usepackage{spverbatim}
+\usepackage{pdfpages}
+% --- ACCESS ---
+\usepackage{enumitem} % for lists
+    % \setlist{nosep} % removes space between items in all lists
+\usepackage{setspace}
+    \setstretch{1.15}
+\usepackage{titling}
+\setlength{\droptitle}{-2em}
+\pretitle{\raggedright\Large\bfseries}
+\posttitle{\par\vspace{0.25em}}
+\preauthor{\raggedright\normalsize}
+\postauthor{\par\vspace{-0.5em}}
+\predate{\raggedright\normalsize}
+\postdate{\par\vspace{-1em}}
+\usepackage{xcolor} % colors for graphs or visuals
+\usepackage{soul} % highlighting text
+% --- CITATIONS ---
+\usepackage[style=numeric]{biblatex}
+\addbibresource{../../refs.bib}
+% --- HEADINGS SPACING ---
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+
+\newlength{\memolabelwidth}
+\setlength{\memolabelwidth}{0.9in}
+% --- HEADINGS---
+\usepackage{titlesec}
+    \titleformat{\section}
+    {\bfseries}
+    {\thesection}{1.5em}{}
+    \titlespacing*{\section}{0pt}{0.7ex}{0.5ex}
+
+    \titleformat{\subsection}
+    {\bfseries}
+    {\thesection}{1.25em}{}
+    \titlespacing*{\subsection}{0pt}{0.25ex}{0.25ex}
+
+    \titleformat{\subsubsection}
+    {\bfseries}
+    {\thesection}{1.0em}{}
+    \titlespacing*{\subsubsection}{0pt}{0.25ex}{0.5ex}
+% --- VISUAL AID ---
+\usepackage{wrapfig}
+\usepackage{float}
+\usepackage{caption}
+
+\begin{document}
+% --- MEMO HEADER ---
+\noindent
+\begin{minipage}[c]{\dimexpr\linewidth-1in\relax}
+\vspace{0.5em}
+\noindent
+% {\Large\bfseries Extended Description}
+% \vspace{2em}
+
+\begin{tabular}{@{}p{\memolabelwidth}@{}p{\dimexpr\linewidth}@{}}
+    {\Large\bfseries MEMO} \\
+    \\
+    \textbf{To:} & Crimson Gray Employees \\
+    \textbf{Author:} & Toma Ara \\
+    \textbf{Date:} & \today \\
+    \textbf{Subject:} & Audience Planner
+\end{tabular}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{1in}
+    \includegraphics[width=\linewidth]{logo.jpg}
+\end{minipage}%
+\par\vspace{0.5em}
+\hrule
+\vspace{1em}
+% --- TITLE ---
+% \title{Extended Description}
+% \author{\small Toma Ara}
+% \date{\small \today}
+% \maketitle
+% --- BODY ---
+% \section*{Formal Definition of Workslop}
+\textbf{How counterproductive workslop negatively impacts all levels of Crimson Gray:}
+
+\begin{small}
+\begin{enumerate}
+    \item The \textbf{Client} requests a consulation about their problem.
+    They need a logical approach and trust the Corporation to provide a relevant, useful solution.
+    \item The \textbf{Supervisor} requests a complete report from their Subordinates.
+    They expect to receive the product of carefully curated the skills and expertise.
+    The Supervisor may use an AI tool to generate an outline that looks great but isn't useful.
+    \item The \textbf{Colleagues and Team members} request each other's support in solving the problem.
+    They receive an evenly distributed portion of the workload.
+    The team may be confused about the Client's problem and use and AI tool to generate a plan.
+    \item The \textbf{Team} submits a report to the \textbf{Supervisor}.
+    Both parties are under a social contract to assume the work is completed and productive.
+    The report may be too long for human comprehension and require AI tools to parse real meaning.
+    \item The \textbf{Supervisor} delivers an end product to the \textbf{Client}.
+    If the client receives workslop, they may not understand that the solution to their problem is not actually there.
+    Over time, failed implementations erode the \textbf{Client $\rightarrow$ Supervisor $\rightarrow$ Team $\rightarrow$ Peer} relationship.
+\end{enumerate}
+\end{small}
+
+% --- REFERENCES ---
+\begin{small}
+    \printbibliography
+\end{small}
+
+\end{document}
+

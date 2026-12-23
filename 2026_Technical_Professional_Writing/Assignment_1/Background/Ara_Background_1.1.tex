@@ -1,0 +1,120 @@
+\documentclass[12pt]{article}
+% --- TYPOGRAPHY ---
+\usepackage[letterpaper,margin=0.75in]{geometry}
+% --- ALIGNMENT ---
+% \usepackage[margin=1in]{geometry}
+% \usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\graphicspath{{./}{../../Graphics/}}
+    \pagestyle{empty}
+\usepackage{hyperref}
+\usepackage{bookmark}
+\usepackage{spverbatim}
+\usepackage{pdfpages}
+% --- ACCESS ---
+\usepackage{enumitem} % for lists
+    % \setlist{nosep} % removes space between items in all lists
+\usepackage{setspace}
+    \setstretch{1.15}
+\usepackage{titling}
+\setlength{\droptitle}{-2em}
+\pretitle{\raggedright\Large\bfseries}
+\posttitle{\par\vspace{0.25em}}
+\preauthor{\raggedright\normalsize}
+\postauthor{\par\vspace{-0.5em}}
+\predate{\raggedright\normalsize}
+\postdate{\par\vspace{-1em}}
+\usepackage{xcolor} % colors for graphs or visuals
+\usepackage{soul} % highlighting text
+% --- CITATIONS ---
+\usepackage[style=numeric]{biblatex}
+\addbibresource{../../refs.bib}
+% --- HEADINGS SPACING ---
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+
+\newlength{\memolabelwidth}
+\setlength{\memolabelwidth}{0.9in}
+% --- HEADINGS---
+\usepackage{titlesec}
+    \titleformat{\section}
+    {\bfseries}
+    {\thesection}{1.5em}{}
+    \titlespacing*{\section}{0pt}{0.7ex}{0.5ex}
+
+    \titleformat{\subsection}
+    {\bfseries}
+    {\thesection}{1.25em}{}
+    \titlespacing*{\subsection}{0pt}{0.25ex}{0.25ex}
+
+    \titleformat{\subsubsection}
+    {\bfseries}
+    {\thesection}{1.0em}{}
+    \titlespacing*{\subsubsection}{0pt}{0.25ex}{0.5ex}
+% --- VISUAL AID ---
+\usepackage{wrapfig}
+\usepackage{float}
+\usepackage{caption}
+
+\begin{document}
+% --- MEMO HEADER ---
+\noindent
+\begin{minipage}[c]{\dimexpr\linewidth-1in\relax}
+\vspace{0.5em}
+\noindent
+% {\Large\bfseries Extended Description}
+% \vspace{2em}
+% --- TITLE ---
+\begin{tabular}{@{}p{\memolabelwidth}@{}p{\dimexpr\linewidth}@{}}
+    {\Large\bfseries MEMO} \\
+    \\
+    \textbf{To:} & Crimson Gray Employees \\
+    \textbf{Author:} & Toma Ara \\
+    \textbf{Date:} & \today \\
+    \textbf{Subject:} & Background Memo
+\end{tabular}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{1in}
+    \includegraphics[width=\linewidth]{logo.jpg}
+\end{minipage}%
+\par\vspace{0.5em}
+\hrule
+\vspace{1em}
+% --- TITLE ---
+% \title{Extended Description}
+% \author{\small Toma Ara}
+% \date{\small \today}
+% \maketitle
+% --- BODY ---
+\section*{Introduction}
+I've been researching overuse of AI tools in the workplace under the “Too Much Stuff” initiative. Below are my findings and reccommendation for implementing safeguards against inappropriate \hl{use of generative tools}.
+
+\section*{Topic and Background}
+Workslop: aside from eroding the critical thought process, the high volume output of modern AI tools detracts from human capacity for productive effort.
+\subsection*{Research}
+Limited data exists on this emergent phenomenon. Most online articles reference two major publications:
+\begin{itemize} %[label={}]
+    \item{The 2025 study titled ``Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task'' from MIT (Manhattan Technical Institute). \cite{mit} Researchers identified a distinct neural profile associated with using AI tools to replace cognitive effort. In terms of this project, \hl{one of the biggest implications} was overreliance on external authority instead of expressing original thought.\cite{mit}\hl{I personally relate to the sense that using an AI summary is not enough information to form an idea that I can stand behind.}}
+    \item{An ongoing 1,150+ participant research survey jointly conducted by tech company BetterUp and Stanford. \cite{betterup}} This is the source of most statistical percentages shared in secondary publications about workslop. They found that 53\% of respondents were annoyed to receive AI generated output from their coworkers and 22\% immediately lost trust.\cite{betterup} From a productivity standpoint, they estimate it takes about 2 additional hours to fix every instance of workslop.
+\end{itemize}
+The results of both studies have limitations. BetterUp reported ``40\% of U.S. deskworkers received workslop last month'' without mentioning the date at time of writing.\cite{betterup} Their website obfuscates technical information with creative design, relegating the participant breakdown (mostly managerial roles) to an unlinked subsection. This is consistent for a self-funded study.
+
+Recent commentary from researched at the University of Vienna, Austria suggests that the findings are significant but the low sample size ($N=159$) is inadequate for determining global behavior. \cite{mit_commentary}
+\section*{Significance}
+Regardless of lagging scientific efforts, the general cultural consensus is overwhelmingly consistent regarding workslop. Users of generative AI are reluctant to disclose their process even when facing reputational consequences among their peers and clients alike.
+Early data from EEG scans of the MIT study shows that AI reliance immediately damages metacognitive engagement and reduces memory formation (even with some debate as to the extrapolated percentage loss). Beyond reduced productivity for the company, workers risk losing access to \hl{their unmet potential for ingenuity and personal life satisfaction} with every press of the oh-so-convenient ``summarize'' button \hl{or the promise of prompting AI to do the work instead of engaging in problem solving}.
+% If workslop is allowed to propagate freely in a company, \hl{no one can guarantee anything they are producing, and any uncertainty compounds AI use. Eventually, the workslop becomes a useless end-product.}
+\section*{Explanation of Scope}
+Preventing workslop starts with recognizing the classic high-volume, low-substance output. ``Too Much Stuff'' starts out as ``Too Much to Do'' before morphing into ``Too Much to Do With'' after generative AI enters the picture.
+\section*{Next Steps}
+Identifying pressure points within the Crimson Gray structure is the first line of defense. What does the company consider workslop versus AI enhanced output? How do we empower employees to recognize and reject counterproductive time sinks? What is the public facing narrative to regain social trust in our products?
+\section{Conclusion}
+\hl{We are in a unique position at the beginning of a new era of technological progress.} How we approach integrating AI tools will determine \hl{whether this is the start of increased innovation or a decline in cognitive standards (?)}.
+% --- REFERENCES ---
+\begin{small}
+    \printbibliography
+\end{small}
+
+\end{document}
+
