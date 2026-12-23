@@ -1,0 +1,172 @@
+\documentclass[12pt]{article}
+% --- TYPOGRAPHY ---
+\usepackage[letterpaper,margin=0.75in]{geometry}
+% --- ALIGNMENT ---
+% \usepackage[margin=1in]{geometry}
+% \usepackage[T1]{fontenc}
+\usepackage{graphicx}
+    \pagestyle{empty}
+\usepackage{hyperref}
+\usepackage{bookmark}
+\usepackage{spverbatim}
+\usepackage{pdfpages}
+% --- ACCESS ---
+\usepackage{enumitem} % for lists
+    % \setlist{nosep} % removes space between items in all lists
+\usepackage{setspace}
+    \setstretch{1.15}
+\usepackage{titling}
+\setlength{\droptitle}{-2em}
+\pretitle{\raggedright\Large\bfseries}
+\posttitle{\par\vspace{0.25em}}
+\preauthor{\raggedright\normalsize}
+\postauthor{\par\vspace{-0.5em}}
+\predate{\raggedright\normalsize}
+\postdate{\par\vspace{-1em}}
+\usepackage{xcolor} % colors for graphs or visuals
+\usepackage{soul} % highlighting text
+% --- CITATIONS ---
+\usepackage[style=numeric]{biblatex}
+\addbibresource{../refs.bib}
+% --- HEADINGS SPACING ---
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+
+\newlength{\memolabelwidth}
+\setlength{\memolabelwidth}{0.9in}
+% --- HEADINGS---
+\usepackage{titlesec}
+    \titleformat{\section}
+    {\bfseries}
+    {\thesection}{1.5em}{}
+    \titlespacing*{\section}{0pt}{0.7ex}{0.5ex}
+
+    \titleformat{\subsection}
+    {\bfseries}
+    {\thesection}{1.25em}{}
+    \titlespacing*{\subsection}{0pt}{0.25ex}{0.25ex}
+
+    \titleformat{\subsubsection}
+    {\bfseries}
+    {\thesection}{1.0em}{}
+    \titlespacing*{\subsubsection}{0pt}{0.25ex}{0.5ex}
+% --- VISUAL AID ---
+\usepackage{wrapfig}
+\usepackage{float}
+\usepackage{caption}
+
+\begin{document}
+% --- MEMO HEADER ---
+\noindent
+\begin{minipage}[c]{\dimexpr\linewidth-1in\relax}
+\vspace{0.5em}
+\noindent
+{\Large\bfseries Extended Description}
+\vspace{2em}
+
+\begin{tabular}{@{}p{\memolabelwidth}@{}p{\dimexpr\linewidth}@{}}
+    % {\Large\bfseries Extended Description} \\
+    % \\
+    % \textbf{To:} & English 402 Course Participants \\
+    \textbf{Author:} & Toma Ara \\
+    \textbf{Date:} & \today \\
+    % % \textbf{Subject:} & Discussion 4, AFTER
+\end{tabular}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{1in}
+    \includegraphics[width=\linewidth]{../Templates/logo.jpg}
+\end{minipage}%
+\par\vspace{0.5em}
+\hrule
+\vspace{1em}
+% --- TITLE ---
+% \title{Extended Description}
+% \author{\small Toma Ara}
+% \date{\small \today}
+% \maketitle
+% --- BODY ---
+% \section*{Formal Definition of Workslop}
+\begin{quote}
+We define workslop as AI generated work content that masquerades as good work, but lacks the substance to
+meaningfully advance a given task. \textit{Harvard Business Review} \cite{workslop}
+\end{quote}
+\section*{Goal}
+Crimson Gray employees should recognize that workslop occurs when they rely on AI \footnote{For the purposes of this project,``AI'' is the common language term for algorithm models.} to compensate for a lack of confidence in completing a task.
+Improper use of AI tools for bypassing the critical thought process is addictive cycle. See {future section} for more information on appropriate usage.
+
+% Updated to reference the audience. Explaining the significance \cite{textbook_ch5_4}
+\section*{Core System Terms}
+\begin{itemize}[label={}]
+    \raggedright
+\item{\subsection*{AI vs. LLM}
+True Artificial Intelligence (AI) is not commercially available yet.
+Tech companies release Large Learning Models (LLM's) for users to interact with through prompts.
+There is a distinction between technically focused AI tools used for data management through terminal commands, and web user interface chats.
+}
+
+\noindent
+\begin{minipage}[l]{0.45\textwidth}
+    \raggedright
+    \vspace{0em}
+\subsection*{Output as Tokens}
+Computational algorithms process a user's prompt and generate tokens as output. Since a computer can't ``read'', each word is translated into a vector quantity.% Shorter sentences \cite{textbook_ch5_4}
+The algorithm filters and sorts the tokens in a series of functions or logic trees to compare the prompt to existing data.
+After processing, these tokens appear in the end product as a paragraph of words, a visual image, a program, a spreadsheet, or any variety of bytes.
+Therefore, output is simply a statistically relevant list of tokens which lack overall meaning.
+Great for a spreadsheet of data points, terrible for communication. % Comparing to familiar things \cite{textbook_ch5_4}
+\end{minipage}\hfill
+\begin{minipage}[r]{0.45\textwidth}
+    \vspace{0em}
+\includegraphics[width=\linewidth]{algorithm_2.png}
+\vspace{0.25em}
+
+\small{\textit{Right: Tokens are selected according to proximity in training materials.}\cite{bytedoodle_vector_databases}}
+\end{minipage}
+\end{itemize}
+\section*{Procedural Mechanisms}
+
+\begin{itemize}[label={}]
+\item{\subsection*{Generating Workslop} \raggedright
+Modern model architectures arrange tokens into grammatically fluent sequences for surface level plausibility.
+The resultant output is typically bloated, lacks contextual accuracy and fails to reflect task-specific reasoning.
+Because the sender lacks the knowledge to spot these flaws, they submit AI generated deliverables as their own work.
+When the recipient reviews the output, it may look correct at first glance.
+Even with sophisticated human revision, Workslop reveals its true nature when someone attempts to put it into action.
+For example, the following infographic implies the recipient could gain some new insight without providing any real content.
+
+\includegraphics[width=0.9\textwidth]{ai_infographic.png}
+
+\small{Graphic by konasense \cite{konasense}}
+
+\small{\textit{Above: Modern LLM's can only recycle existing information, and it's cheaper to remix the user's own prompt instead of adding value.}
+}
+}
+\subsection*{Deferred Effort}
+\raggedright
+Tech companies advertise lower marginal cost for producing deliverables but ignore the diminishing returns.
+Both senders and recipients of AI generated deliverables experience increased mental load. \cite{ai_slop_article}
+Prompting is a time-consuming, mentally taxing process.
+The recipient becomes an unwitting ``Quality Control'' committee.
+Instead of building upon their peer's work, an employee must take time to review it for accuracy.
+Cornelia Walther describes this phenomenon in her article ``AI Workslop: When Productivity Becomes Someone Else's Problem'' for Knowledge at Wharton. \cite{wharton}
+\subsection*{Cognitive Debt}
+\raggedright
+Also called Decision Fatigue. A natural consequence of condensing weeks of reasoning into a few hours of AI prompting.
+\subsection*{AI Psychosis}
+\raggedright
+A state of being in which the user genuinely believes they are accomplishing some great endeavor via AI prompting.
+
+\end{itemize}
+\section*{Conclusion}
+Algorithms trained on human behavior amplify that our tendency to take the path of least resistance.
+Although AI is not designed to replace human effort, users who misunderstand its purpose often treat it as a shortcut.
+The initial elation at successfully passing off AI-generated workslop eventually gives way to reduced self-confidence and skill stagnation.
+
+% --- REFERENCES ---
+\begin{small}
+    \printbibliography
+\end{small}
+
+\end{document}
+
