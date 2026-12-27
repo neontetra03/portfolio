@@ -1,0 +1,134 @@
+\documentclass[12pt]{article}
+% --- TYPOGRAPHY ---
+\usepackage[letterpaper,margin=0.75in]{geometry}
+% --- ALIGNMENT ---
+% \usepackage[margin=1in]{geometry}
+% \usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\graphicspath{{./}{../Graphics/}}
+    \pagestyle{empty}
+\usepackage{hyperref}
+\usepackage{bookmark}
+\usepackage{spverbatim}
+\usepackage{pdfpages}
+% --- ACCESS ---
+\usepackage{enumitem} % for lists
+    \setlist{nosep} % removes space between items in all lists
+\usepackage{setspace}
+    \setstretch{1.15}
+\usepackage{titling}
+\setlength{\droptitle}{-2em}
+\pretitle{\raggedright\Large\bfseries}
+\posttitle{\par\vspace{0.25em}}
+\preauthor{\raggedright\normalsize}
+\postauthor{\par\vspace{-0.5em}}
+\predate{\raggedright\normalsize}
+\postdate{\par\vspace{-1em}}
+\usepackage{xcolor} % colors for graphs or visuals
+\usepackage{soul} % highlighting text
+% --- CITATIONS ---
+\usepackage[style=numeric,backend=biber]{biblatex}
+% \renewbibmacro*{finentry}{%
+%   \iffieldundef{abstract}
+%     {}
+%     {\par\smallskip
+%      \textit{Abstract: }\printfield{abstract}}%
+%   \finentry}
+\addbibresource{../refs.bib}
+% --- HEADINGS SPACING ---
+
+\usepackage[none]{hyphenat}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+
+\newlength{\memolabelwidth}
+\setlength{\memolabelwidth}{0.9in}
+% --- HEADINGS---
+\usepackage{titlesec}
+    \titleformat{\section}
+    {\bfseries}
+    {\thesection}{1.5em}{}
+    \titlespacing*{\section}{0pt}{0.7ex}{0.5ex}
+
+    \titleformat{\subsection}
+    {\bfseries}
+    {\thesection}{1.25em}{}
+    \titlespacing*{\subsection}{0pt}{0.25ex}{0.25ex}
+
+    \titleformat{\subsubsection}
+    {\bfseries}
+    {\thesection}{1.0em}{}
+    \titlespacing*{\subsubsection}{0pt}{0.25ex}{0.5ex}
+% --- VISUAL AID ---
+\usepackage{wrapfig}
+\usepackage{float}
+\usepackage{caption}
+
+\begin{document}
+% \section{Memo Header}
+\noindent
+\begin{minipage}[c]{\dimexpr\linewidth-1in\relax}
+\vspace{0.5em}
+\noindent
+{\Large\bfseries Infographic Planner}
+\vspace{2em}
+
+\begin{tabular}{@{}p{\memolabelwidth}@{}p{\dimexpr\linewidth}@{}}
+    % {\Large\bfseries Extended Description} \\
+    % \\
+    % \textbf{To:} & English 402 Course Participants \\
+    \textbf{Author:} & Toma Ara \\
+    \textbf{Date:} & \today \\
+    % % \textbf{Subject:} & Discussion 4, AFTER
+\end{tabular}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{1in}
+    \IfFileExists{logo.jpg}
+        {\includegraphics[width=\linewidth]{logo.jpg}}
+        {\IfFileExists{../../Graphics/logo.jpg}
+            {\includegraphics[width=\linewidth]{../../Graphics/logo.jpg}}
+            {\fbox{\parbox[c][0.75in][c]{0.75in}{\centering\footnotesize Logo}}}}
+\end{minipage}%
+\par\vspace{0.5em}
+\hrule
+\vspace{1em}
+
+% \section{Body Text}
+\begin{tabular}{|c|c|c|}
+    Audience & Identify your audience, their interests, and their information needs. Consider how they will access the graphic and the context in which they will use the information the graphic contains. & \\
+
+    Purpose & Describe what you hope to accomplish through the infographic. What are the intended outcomes for the audience as a result of reading your infographic. What will they know or be able to do? & \\
+
+    Data Sources & The data sources I will use include... & \\
+
+    Create Your Story & Create the story's main message, using primary points, secondary points, and details that support the graphics purpose. Consider the foundational information the audience needs in order to understand the main message. Create a conclusion or call to action - that's the main “take-away” for your readers. & \\
+    Main Point & What is the “burning problem” your infographic will help solve for your readers? A burning problem is an urgent problem that your audience faces in their day-to-day lives or a question they want answered, for example: How can we solve the cat overpopulation problem in Canada? \\
+
+    Secondary Points & What are the (2-3) supporting questions you need to answer?  Supporting questions are questions you need to answer in order to fully understand/answer the question at the heart of your burning problem. For example: How many cats are there currently in shelters? What are the best ways to prevent overpopulation? & \\
+
+    Details & What are the (1-2) probing questions I need to answer? Probing questions help you hone in on the problem.  For example: Has the number of cats in shelters been reduced at all? How much time is being devoted to addressing cat overpopulation? & \\
+
+    Goal & Determine your main communication goal for this infographic. Do you need to:
+
+Provide a quick overview of…something (object, idea, system, etc.)
+Explain and simplify a complex process
+Display research data or survey results
+Summarize a news article, report, or long blog post
+Compare and contrast multiple options
+Raise awareness about an issue or cause
+Other? & \\
+
+    My title (main heading) is: &  & \\
+
+    My introduction says: &  & \\
+
+    My sections (or section headings) will be: &
+\end{tabular}
+% \section*{Formal Definition of Workslop}
+
+% \section{References}
+% \printbibliography
+
+\end{document}
+

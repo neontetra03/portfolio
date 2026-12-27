@@ -5,7 +5,7 @@
 % \usepackage[margin=1in]{geometry}
 % \usepackage[T1]{fontenc}
 \usepackage{graphicx}
-\graphicspath{{./}{../../Graphics/}}
+\graphicspath{{./}{../Graphics/}}
     \pagestyle{empty}
 \usepackage{hyperref}
 \usepackage{bookmark}
@@ -13,7 +13,7 @@
 \usepackage{pdfpages}
 % --- ACCESS ---
 \usepackage{enumitem} % for lists
-    % \setlist{nosep} % removes space between items in all lists
+    \setlist{nosep} % removes space between items in all lists
 \usepackage{setspace}
     \setstretch{1.15}
 \usepackage{titling}
@@ -28,14 +28,15 @@
 \usepackage{soul} % highlighting text
 % --- CITATIONS ---
 \usepackage[style=numeric]{biblatex}
-\renewbibmacro*{finentry}{%
-  \iffieldundef{abstract}
-    {}
-    {\par\smallskip
-     \textit{Abstract: }\printfield{abstract}}%
-  \finentry}
-\addbibresource{../../refs.bib}
+% \renewbibmacro*{finentry}{%
+%   \iffieldundef{abstract}
+%     {}
+%     {\par\smallskip
+%      \textit{Abstract: }\printfield{abstract}}%
+%   \finentry}
+\addbibresource{../refs.bib}
 % --- HEADINGS SPACING ---
+\usepackage[none]{hyphenat}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0.5em}
 
@@ -87,6 +88,7 @@
 \par\vspace{0.5em}
 \hrule
 \vspace{1em}
+% \raggedright
 % --- TITLE ---
 % \title{Extended Description}
 % \author{\small Toma Ara}
@@ -94,32 +96,38 @@
 % \maketitle
 % --- BODY ---
 \section*{Infographic Design Approach}
-My topic is difficult to capture visually. AI workslop has permeated all corners of online information, especially infographics. My primary challenge will be designing a visual aid about poorly designed materials. I already recognize visual tells in AI generated work, but I still need why they are a problem.
+My topic is difficult to capture visually. AI workslop has permeated all corners of online information, especially infographics. My primary challenge will be designing a visual aid about poorly designed materials. I already recognize visual tells in AI generated work, but I still need why they are a problem. I'm not certain how to approach this, but I've found some sources to reference:
+\begin{enumerate}
+    \item Bentley-Gallup Business in Society Survey 2026 Report about consumer perspective on AI generated visual aids. \cite{bentley-gallup}
+    \item The Bunker's op-ed by a graphic designer explaining the design elements that separate AI from human media.
+    \item A peer-reviewed journal article about integrity and generative AI use in the scientific field. \cite{american_scientist}
+    \item A published study of how ``weaponized'' generative AI imagery influenced the electoral process in Guatemala, Ecuador, and Honduras.
+    \item An anti-bias pick, Cornell University finding titled ``AI writing on social media is associated with greater engagement and productivity'' \cite{cornell}.
+\end{enumerate}
+
+\begin{wrapfigure}{r}{0.4\textwidth}
+\raggedleft
+\includegraphics[width=0.9\linewidth]{bad_infographic.jpg}
+\end{wrapfigure}
+
 \section*{Three Interesting Things}
-    \begin{itemize}[label={}]
-        \item{NASA's publically available infographics do not always follow HATS/SARC guidelines. According to their website, students in 5th grade and up are involved in the project.
-        }
-        \includegraphics[width=0.5\textwidth]{bad_infographic.jpg}
-        \item{Experiments 1-3 reflect careful consideration.
-        Only a very specific audience would care to source a lidless wooden box, find urethane board and assemble the structure only to hear a slight difference in tone.
-        For the right reader, I can see how this endears the ``Yamaha'' brand.
-        }
-        \item{I noticed the effort to engage a plain language audience as discussed in Chapter 1.
-        The writers used leading questions like ``Why do the spaces between frets grow narrower down the neck?'' to effectively guide the reader's attention.
-        }
-    \end{itemize}
+
+NASA's publically available infographics do not always follow CRAP design principles. According to their website, students in 5th grade and up are involved in the project.
+
+Infographics should illuminate the information, not conceal it with vague imagery. Delanie Nelson of Smartbug online blog describes ``the fine margin that separates you from your competition \dots and from children's books'' \cite{smartbug}.
+
+The COVID pandemic launched health infographics into the mainstream consciousness. People would believe any infographic without sources. Pre-AI, creating an infographic required training in Adobe Illustrator or time with Canva design. Experts who had the inclination to make infographics filtered only useful information. Now that AI has overtaken the market, infographics are losing public trust.
+
 \section*{Two Applications}
-    \begin{itemize}[label={}]
-        \item{I would apply these concepts to my own writing by implementing progressive vocabulary.
-        Yamaha structured the flow to increase in complexity as the reader gains the knowledge.
+    \begin{itemize}%[label={}]
+        \item{I would attempt to make data visualization infographic instead of an Editorial. ColumnFive describes the specific goals of each type. Although my audience may expect an editorial infographic, a data visualization would radically shape their psyche to recognize the potential impact of workslop.
         }
-        \item{I would also push the specificity factor beyond the norm.
-        After all, the only people willing to read a technical description are the same group who would appreciate a highly catered experience.
+        \item{I didn't see flow in every example infographic. I would design the infographic with the extra details seamlessly incorporated into the main flowchart instead of distracting the viewer from the margins.
         }
     \end{itemize}
 \section*{One New Piece of Information}
-    \begin{itemize}[label={}]
-        \item{The spaces between frets on an acoustic guitar's neck are spaced to raise the pitch by one semitone, according to the general physics relationship between frequency and theoretical string length.
+    \begin{itemize}%[label={}]
+        \item{Data Visualization, Information Design and Editorial Infographics exist to serve specific purposes. A ``good'' infographic can still fail if the audience expects a different design goal.
         }
     \end{itemize}
 % --- REFERENCES ---
