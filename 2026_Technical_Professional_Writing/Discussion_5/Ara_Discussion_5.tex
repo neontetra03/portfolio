@@ -1,0 +1,112 @@
+\documentclass[12pt]{article}
+% --- TYPOGRAPHY ---
+\usepackage[letterpaper,margin=0.75in]{geometry}
+% --- ALIGNMENT ---
+% \usepackage[margin=1in]{geometry}
+% \usepackage[T1]{fontenc}
+\usepackage{graphicx}
+\graphicspath{{./}{../Graphics/}}
+    \pagestyle{empty}
+\usepackage{hyperref}
+\usepackage{bookmark}
+\usepackage{spverbatim}
+\usepackage{pdfpages}
+% --- ACCESS ---
+\usepackage{enumitem} % for lists
+    % \setlist{nosep} % removes space between items in all lists
+\usepackage{setspace}
+    \setstretch{1.15}
+\usepackage{titling}
+\setlength{\droptitle}{-2em}
+\pretitle{\raggedright\Large\bfseries}
+\posttitle{\par\vspace{0.25em}}
+\preauthor{\raggedright\normalsize}
+\postauthor{\par\vspace{-0.5em}}
+\predate{\raggedright\normalsize}
+\postdate{\par\vspace{-1em}}
+\usepackage{xcolor} % colors for graphs or visuals
+\usepackage{soul} % highlighting text
+% --- CITATIONS ---
+\usepackage[style=numeric]{biblatex}
+\addbibresource{../refs.bib}
+% --- HEADINGS SPACING ---
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5em}
+
+\newlength{\memolabelwidth}
+\setlength{\memolabelwidth}{0.9in}
+% --- HEADINGS---
+\usepackage{titlesec}
+    \titleformat{\section}
+    {\bfseries}
+    {\thesection}{1.5em}{}
+    \titlespacing*{\section}{0pt}{0.7ex}{0.5ex}
+
+    \titleformat{\subsection}
+    {\bfseries\itshape}
+    {\thesection}{1.25em}{}
+    \titlespacing*{\subsection}{0pt}{0.25ex}{0.25ex}
+
+    \titleformat{\subsubsection}
+    {\itshape}
+    {\thesection}{1.0em}{}
+    \titlespacing*{\subsubsection}{0pt}{0.25ex}{0.5ex}
+% --- VISUAL AID ---
+\usepackage{wrapfig}
+\usepackage{float}
+\usepackage{caption}
+
+\begin{document}
+% --- MEMO HEADER ---
+\noindent
+\begin{minipage}[c]{\dimexpr\linewidth-1in\relax}
+\vspace{0.5em}
+\noindent
+% {\Large\bfseries Extended Description}
+% \vspace{2em}
+
+\begin{tabular}{@{}p{\memolabelwidth}@{}p{\dimexpr\linewidth}@{}}
+    {\Large\bfseries MEMO} \\
+    \\
+    \textbf{To:} & English 402 Course Participants \\
+    \textbf{Author:} & Toma Ara \\
+    \textbf{Date:} & \today \\
+    \textbf{Subject:} & Discussion 5
+\end{tabular}
+\end{minipage}
+\hfill
+\begin{minipage}[c]{1in}
+    \includegraphics[width=\linewidth]{logo.jpg}
+\end{minipage}%
+\par\vspace{0.5em}
+\hrule
+\vspace{1em}
+% --- TITLE ---
+% \title{Extended Description}
+% \author{\small Toma Ara}
+% \date{\small \today}
+% \maketitle
+% --- BODY ---
+% \section*{Formal Definition of Workslop}
+I chose to review the Hubspot/Margin Website because I found the poorly designed user interface ironic for a marketing firm. \cite{margin}
+
+\section*{How well does it reflect the design principles in today's readings?}
+This source had appropriately sized sans-serif typography per Chapter 4.3 on Page design. The sections were well-defined as separate entities, but still adhered to a cohesive organizational style.
+\section*{What changes, if any, would you make?}
+\begin{enumerate}
+\item Informative Abstracts under each heading to guide the reader toward an appropriate section.
+\item Specific figures with a caption to explain relevance (or an explanation in the abstract) instead of generic stock photos.
+\item Align the sections in columns. The current scattered layout is a dead giveaway for AI generated workslop. No web design platform offers such messy templates and a front-end developer would have better PARC design sense.
+\item Cut down the content within the sections. The current offering is overprocessed. It's all just Hubspot being the best ``agency, website builder, solutions partner, automation strategy, CRM management, buzzword'' in Australia restated so many ways. Very likely AI generated fluff.
+\end{enumerate}
+\section*{Make connections to specific principles from the readings/videos.}
+This source relied heavily on (brief) Titles as described in Chapter 2.11. Readers need more information about the contents before committing to clicking a link.
+
+I hesitate to reference an author or writer because the content lacks completely lacks tone. Although Chapter 5 encourages formal writing when appropriate, the intended audience of this website is a consumer. The writing should reflect some effort to establish rapport.
+% --- REFERENCES ---
+\begin{small}
+    \printbibliography
+\end{small}
+
+\end{document}
+

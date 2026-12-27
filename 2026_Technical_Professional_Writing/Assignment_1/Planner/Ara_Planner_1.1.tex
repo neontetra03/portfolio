@@ -81,6 +81,7 @@
 \par\vspace{0.5em}
 \hrule
 \vspace{1em}
+\raggedright
 % --- TITLE ---
 % \title{Extended Description}
 % \author{\small Toma Ara}
@@ -88,30 +89,43 @@
 % \maketitle
 % --- BODY ---
 % \section*{Formal Definition of Workslop}
-\textbf{How counterproductive workslop negatively impacts all levels of Crimson Gray:}
-
+\section*{Target Audience Identity}
+This document is written for Crimson and Gray employees, including supervisors, project teams, and individual contributors. Because most businesses face similar problems with generative Artificial Intelligence (AI), Crimson and Gray will use this project as an internal pilot. The results will serve as a model for outside businesses and nonprofits.
+\section*{Education Background}
+Most employees are experts in management, research, or operations, not computer science. They use AI through web chat interfaces rather than terminal commands or code. Because these chat interfaces mimic human conversation, users often mistake a Large Language Model (LLM) for a reasoning partner instead of a statistical text generator.
+\section*{Current Relationship Toward AI}
+Tight deadlines push employees to look for faster ways to finish work. Some employees use AI to draft outlines, summaries, or reports without disclosing it. Their coworkers then spend extra time checking and fixing those drafts.
+\section*{Information Needs}
+To change how they use AI, employees need clear answers to the following questions:
+\begin{small} \begin{itemize}%[label=]
+\item What is workslop, and why does it look acceptable at first glance?
+\item How do LLMs predict tokens instead of reasoning through a problem?
+\item How does offloading mental effort create cognitive debt, increase review time, and damage trust with coworkers and clients?
+\end{itemize} \end{small}
+\section*{Context for Document Use}
+Crimson and Gray will distribute the Extended Description internally under the ``Too Much Stuff'' initiative. Supervisors and project teams will use it to spot low-substance AI output and set clear expectations for deliverables. Once tested internally, the document will help external clients establish their own AI guidelines.
+\section*{How counterproductive workslop negatively impacts all levels of Crimson Gray:}
+This breakdown illustrates how a workslop cascades across our internal hierarchy and into client deliverables:
 \begin{small}
 \begin{enumerate}
-    \item The \textbf{Client} requests a consulation about their problem.
-    They need a logical approach and trust the Corporation to provide a relevant, useful solution.
-    \item The \textbf{Supervisor} requests a complete report from their Subordinates.
-    They expect to receive the product of carefully curated the skills and expertise.
-    The Supervisor may use an AI tool to generate an outline that looks great but isn't useful.
-    \item The \textbf{Colleagues and Team members} request each other's support in solving the problem.
+    \item \textbf{Clients} requests a consulation about their problem.
+    They expect a logical approach and trust the Corporation to deliver a useful solution.
+    \item \textbf{Supervisors} requests a complete report from their \textbf{Teams}, expecting the product of carefully curated skill and expertise.
+    Under deadline pressure, \textbf{Supervisors} may use an AI tool to generate a complex outline that lacks direction.
+    \item \textbf{Teams} divide the workload and ask \textbf{Peers} for support during the process.
     They receive an evenly distributed portion of the workload.
-    The team may be confused about the Client's problem and use and AI tool to generate a plan.
-    \item The \textbf{Team} submits a report to the \textbf{Supervisor}.
-    Both parties are under a social contract to assume the work is completed and productive.
-    The report may be too long for human comprehension and require AI tools to parse real meaning.
-    \item The \textbf{Supervisor} delivers an end product to the \textbf{Client}.
-    If the client receives workslop, they may not understand that the solution to their problem is not actually there.
-    Over time, failed implementations erode the \textbf{Client $\rightarrow$ Supervisor $\rightarrow$ Team $\rightarrow$ Peer} relationship.
+    When confused about the client's problem, \textbf{Peers} may prompt an AI tool to build a plan instead of working through the ambiguity.
+    \item \textbf{Teams} submit a report to their \textbf{Supervisors}, who assume the work is accurate and complete.
+    If the report contains bloated AI-generated text, it may require AI tools to evaluate it.
+    \item \textbf{Supervisors} deliver the final product to \textbf{Clients}.
+    If the \textbf{Client} receives workslop, they may not immediately realize the actual solution to their original problem is missing.
+    Over time, failed implementations erode trust across the \textbf{Client $\rightarrow$ Supervisor $\rightarrow$ Team $\rightarrow$ Peer} relationship.
 \end{enumerate}
 \end{small}
 
 % --- REFERENCES ---
 \begin{small}
-    \printbibliography
+    % \printbibliography
 \end{small}
 
 \end{document}

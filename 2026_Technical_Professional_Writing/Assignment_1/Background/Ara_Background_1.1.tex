@@ -28,6 +28,12 @@
 \usepackage{soul} % highlighting text
 % --- CITATIONS ---
 \usepackage[style=numeric]{biblatex}
+\renewbibmacro*{finentry}{%
+  \iffieldundef{abstract}
+    {}
+    {\par\smallskip
+     \textit{Abstract: }\printfield{abstract}}%
+  \finentry}
 \addbibresource{../../refs.bib}
 % --- HEADINGS SPACING ---
 \setlength{\parindent}{0pt}
@@ -71,7 +77,7 @@
     \textbf{To:} & Crimson Gray Employees \\
     \textbf{Author:} & Toma Ara \\
     \textbf{Date:} & \today \\
-    \textbf{Subject:} & Background Memo
+    \textbf{Subject:} & Background on overuse of AI in the workplace
 \end{tabular}
 \end{minipage}
 \hfill
@@ -88,33 +94,43 @@
 % \maketitle
 % --- BODY ---
 \section*{Introduction}
-I've been researching overuse of AI tools in the workplace under the “Too Much Stuff” initiative. Below are my findings and reccommendation for implementing safeguards against inappropriate \hl{use of generative tools}.
+I have been researching the overuse of generative Artificial Intelligence (AI) tools in the workplace under the "Too Much Stuff" initiative. This memo outlines my findings and recommends safeguards against inappropriate use of these tools. Crimson and Gray will pilot these standards internally with our supervisors, project teams, and individual contributors first. The finished framework will then act as a model for external businesses and nonprofits facing the same problem.
 
 \section*{Topic and Background}
-Workslop: aside from eroding the critical thought process, the high volume output of modern AI tools detracts from human capacity for productive effort.
+Aside from eroding the critical thought process, the high volume output of modern AI tools reduces human capacity for productive effort. In the workplace, workslop is polished, AI-generated content that lacks the substance needed to advance a task
 \subsection*{Research}
-Limited data exists on this emergent phenomenon. Most online articles reference two major publications:
+Limited empirical data exists on this emergent phenomenon. Most online articles cite two major publications:
 \begin{itemize} %[label={}]
-    \item{The 2025 study titled ``Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task'' from MIT (Manhattan Technical Institute). \cite{mit} Researchers identified a distinct neural profile associated with using AI tools to replace cognitive effort. In terms of this project, \hl{one of the biggest implications} was overreliance on external authority instead of expressing original thought.\cite{mit}\hl{I personally relate to the sense that using an AI summary is not enough information to form an idea that I can stand behind.}}
-    \item{An ongoing 1,150+ participant research survey jointly conducted by tech company BetterUp and Stanford. \cite{betterup}} This is the source of most statistical percentages shared in secondary publications about workslop. They found that 53\% of respondents were annoyed to receive AI generated output from their coworkers and 22\% immediately lost trust.\cite{betterup} From a productivity standpoint, they estimate it takes about 2 additional hours to fix every instance of workslop.
-\end{itemize}
-The results of both studies have limitations. BetterUp reported ``40\% of U.S. deskworkers received workslop last month'' without mentioning the date at time of writing.\cite{betterup} Their website obfuscates technical information with creative design, relegating the participant breakdown (mostly managerial roles) to an unlinked subsection. This is consistent for a self-funded study.
+    \item{\textbf{MIT Study (2025):} Researchers at the Massachusetts Institute of Technology (MIT) published a preprint copy of \textit{``Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task''} \cite{mit}. Nataliya Kosmyna and colleagues split the participants into three groups of 18: one used ChatGPT, one used a standard search engine, and one worked without external tools. The team identified a distinct neural profile when users replace cognitive effort with AI tools. Electrode electroencephalography (EEG) data showed that neural connectivity dropped as external support increased.
 
-Recent commentary from researched at the University of Vienna, Austria suggests that the findings are significant but the low sample size ($N=159$) is inadequate for determining global behavior. \cite{mit_commentary}
+    The study reported that 83.3\% of LLM users could not quote a line from the essay they had just finished, and none produced an accurate quote \cite{mit}. LLM users also portrayed weaker ownership over their work.
+
+    Also noteworthy, the human English teachers reviewing the essays blind described many AI-assisted drafts as ``soulless,'' noting that polished grammar hid empty claims and a lack of personal insight \cite{mit}.
+    }
+    \item{\textbf{BetterUp and Stanford survey:} An ongoing 1,150+ participant research survey jointly conducted by tech company BetterUp and Stanford University \cite{betterup}. This is the source of most statistical percentages shared in secondary publications about workslop. They found that 53\% of respondents were annoyed to receive AI generated output from their coworkers and 22\% immediately lost trust.\cite{betterup} From a productivity standpoint, they estimate it takes about 2 additional hours to fix every instance of workslop. BetterUp notes that leaders can curb this behavior by setting clear guardrails, modeling thoughtful AI use, and encouraging a "pilot" mindset rather than passive delegation \cite{betterup}.
+    }
+\end{itemize}
+Both studies have clear limitations. BetterUp's webpage reads like workslop itself. It wraps headline statistics in marketing copy, pairs the results with a sales pitch for BetterUp's commercial platform, and buries the September 2025 survey details in a single-sentence footnote. More importantly, Kate Niederhoffer, the Stanford scientist processing the data, has not yet published her full findings. Until that underlying methodology and dataset appear in print, the survey numbers remain preliminary.
+
+Meanwhile, recent commentary from researchers at the University of Vienna, Austria suggests that while the findings are significant, the low sample size ($N=159$) is inadequate for determining global behavior. \cite{mit_commentary}
 \section*{Significance}
-Regardless of lagging scientific efforts, the general cultural consensus is overwhelmingly consistent regarding workslop. Users of generative AI are reluctant to disclose their process even when facing reputational consequences among their peers and clients alike.
-Early data from EEG scans of the MIT study shows that AI reliance immediately damages metacognitive engagement and reduces memory formation (even with some debate as to the extrapolated percentage loss). Beyond reduced productivity for the company, workers risk losing access to \hl{their unmet potential for ingenuity and personal life satisfaction} with every press of the oh-so-convenient ``summarize'' button \hl{or the promise of prompting AI to do the work instead of engaging in problem solving}.
+Regardless of lagging scientific efforts, the general cultural consensus is clear. Generative AI users are reluctant to disclose their process even at risk of losing credibility with peers and clients.
+Early data from EEG scans of the MIT study shows that AI reliance immediately damages metacognitive engagement and reduces memory formation (even with some debate as to the extrapolated percentage loss).  Beyond cutting company productivity, pressing the "summarize" button erodes employee ingenuity and job satisfaction. Prompting AI to do the work is an empty shortcut. Overusing AI tools replaces essential opportunities for practicing problem-solving.
 % If workslop is allowed to propagate freely in a company, \hl{no one can guarantee anything they are producing, and any uncertainty compounds AI use. Eventually, the workslop becomes a useless end-product.}
+
 \section*{Explanation of Scope}
-Preventing workslop starts with recognizing the classic high-volume, low-substance output. ``Too Much Stuff'' starts out as ``Too Much to Do'' before morphing into ``Too Much to Do With'' after generative AI enters the picture.
-\section*{Next Steps}
+Preventing workslop starts with recognizing the classic high-volume, low-substance output. Once generative AI enters the workplace, ``Too Much to Do'' quickly morphs into ``Too Much to Do With.''
+
+This initial phase focuses on education and shared vocabulary rather than formal policy enforcement. Specifically, the project explains how web-based Large Language Models (LLMs) generate plausible but empty text, and it documents the operational costs of rework, cognitive debt, and lost trust. It targets non-technical staff (supervisors, project teams, and individual contributors) who use chat interfaces under deadline pressure.
+
 Identifying pressure points within the Crimson Gray structure is the first line of defense. What does the company consider workslop versus AI enhanced output? How do we empower employees to recognize and reject counterproductive time sinks? What is the public facing narrative to regain social trust in our products?
 \section{Conclusion}
-\hl{We are in a unique position at the beginning of a new era of technological progress.} How we approach integrating AI tools will determine \hl{whether this is the start of increased innovation or a decline in cognitive standards (?)}.
+We are in a unique position at the beginning of a new era of technological progress. How do we empower employees to recognize and reject counterproductive time sinks? Crimson and Gray has an immediate opportunity set clear AI guidelines early. Doing so will keep our cognitive standards intact while giving outside organizations a proven model to follow.
 % --- REFERENCES ---
-\begin{small}
-    \printbibliography
-\end{small}
-
+% \begin{small}
+%     \printbibliography
+% \end{small}
+% \nocite{nasa_skill}
+\printbibliography
 \end{document}
 

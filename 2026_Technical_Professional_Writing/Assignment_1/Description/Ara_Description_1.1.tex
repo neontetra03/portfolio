@@ -5,6 +5,7 @@
 % \usepackage[margin=1in]{geometry}
 % \usepackage[T1]{fontenc}
 \usepackage{graphicx}
+\usepackage{amsmath}
 \graphicspath{{./}{../../Graphics/}}
     \pagestyle{empty}
 \usepackage{hyperref}
@@ -89,12 +90,12 @@
 % --- BODY ---
 % \section*{Formal Definition of Workslop}
 \begin{quote}
-We define workslop as AI generated work content that masquerades as good work, but lacks the substance to
-meaningfully advance a given task. \textit{Harvard Business Review} \cite{workslop}
+\textit{We define workslop as AI generated work content that masquerades as good work, but lacks the substance to
+meaningfully advance a given task. Harvard Business Review} \cite{workslop}
 \end{quote}
 \section*{Goal}
-Crimson Gray employees should recognize that workslop occurs when they rely on AI \footnote{For the purposes of this project,``AI'' is the common language term for algorithm models.} to compensate for a lack of confidence in completing a task.
-Improper use of AI tools for bypassing the critical thought process is addictive cycle. See {future section} for more information on appropriate usage.
+Crimson Gray employees should recognize that workslop occurs when they rely on AI tools to compensate for lack of confidence. Using AI to skip critical thinking forms an addictive cycle. As Crimson and Gray pilots internal standards for generative tools, staff must understand how these systems operate and why their outputs fail under review. In this document, ``AI'' refers to commercial algorithmic models available to everyday users.
+% Improper use of AI tools for bypassing the critical thought process is addictive cycle. See {future section} for more information on appropriate usage.
 
 % Updated to reference the audience. Explaining the significance \cite{textbook_ch5_4}
 \section*{Core System Terms}
@@ -102,72 +103,79 @@ Improper use of AI tools for bypassing the critical thought process is addictive
     \raggedright
 \item{\subsection*{AI vs. LLM}
 True Artificial Intelligence (AI) is not commercially available yet.
-Tech companies release Large Learning Models (LLM's) for users to interact with through prompts.
-There is a distinction between technically focused AI tools used for data management through terminal commands, and web user interface chats.
+Tech companies release Large Language Models (LLMs) for users to operate with text prompts.
+There is a distinction between technically focused AI tools used for data management through terminal commands, and web user interface chats. Most workplace workslop starts in these web chats, where conversational phrasing hides the mechanical process underneath.
 }
 
 \noindent
-\begin{minipage}[l]{0.45\textwidth}
+\begin{minipage}[t]{0.45\textwidth}
     \raggedright
     \vspace{0em}
 \subsection*{Output as Tokens}
-Computational algorithms process a user's prompt and generate tokens as output. Since a computer can't ``read'', each word is translated into a vector quantity.% Shorter sentences \cite{textbook_ch5_4}
-The algorithm filters and sorts the tokens in a series of functions or logic trees to compare the prompt to existing data.
-After processing, these tokens appear in the end product as a paragraph of words, a visual image, a program, a spreadsheet, or any variety of bytes.
-Therefore, output is simply a statistically relevant list of tokens which lack overall meaning.
-Great for a spreadsheet of data points, terrible for communication. % Comparing to familiar things \cite{textbook_ch5_4}
-\end{minipage}\hfill
-\begin{minipage}[r]{0.45\textwidth}
-    \vspace{0em}
-\includegraphics[width=\linewidth]{algorithm_2.png}
-\vspace{0.25em}
+Computational algorithms process a user's prompt and generate tokens as output. Since a computer cannot read, the system converts each word into a token (a unique numerical vector). % Shorter sentences \cite{textbook_ch5_4}
+The algorithm filters these tokens through mathematical functions and logic trees to compare the prompt against its training data.
+% After processing, these tokens appear in the end product as a paragraph of words, a visual image, a program, a spreadsheet, or any variety of bytes.
+\vspace{1em}
 
-\small{\textit{Right: Tokens are selected according to proximity in training materials.}\cite{bytedoodle_vector_databases}}
+The output is a statistically probable string of tokens without genuine meaning.
+
+Great for a spreadsheet, terrible for actionable communication. % Comparing to familiar things \cite{textbook_ch5_4}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.45\textwidth}
+    \vspace{0em}
+    % \begin{center}
+\fbox{\includegraphics[width=0.95\linewidth]{algorithm_2.png}}
+% \vspace{0.25em}
+    \label{token_vectors}
+    % \end{center}
+    % \vspace{-.5em}
+    \captionof{figure}{\raggedright Visualization plot of token selection by proximity. Related terms such as ``woman'' and ``queen'' are separate from unrelated words like ``apple'' \cite{bytedoodle_vector_databases}.}
 \end{minipage}
 \end{itemize}
-\section*{Procedural Mechanisms}
+\section*{Mechanisms Involved in Generating Workslop}
 
+Modern model architectures arrange tokens into grammatically fluent sequences with surface level plausibility.
+The typical output is bloated, lacks contextual accuracy and fails to reflect task-specific reasoning.
+When the sender lacks the knowledge to spot (or correct) these flaws, they submit AI generated deliverables as their own work.
+When a recipient reviews the file, it may look correct at first glance.
+Even after sophisticated human revision, workslop always breaks down when someone attempts to put it into action.
+% \vspace{1em}
+
+For example, Figure~\eqref{infographic} implies the recipient could gain some new insight yet it recycles basic terms without adding depth. Modern LLMs can only remix existing text, and rephrasing a user's prompt costs less than adding real value.
+\begin{figure}
+\begin{minipage}[t]{\linewidth}
+\fbox{\includegraphics[width=\linewidth]{ai_infographic.png} }
+\caption{This Infographic intended to ``Explain how tokens work in AI models'' actually illustrates how workslop is often too vague for efficacy. Image Source: konasense online blog \cite{konasense}}
+\label{infographic}
+\end{minipage}
+\end{figure}
 \begin{itemize}[label={}]
-\item{\subsection*{Generating Workslop} \raggedright
-Modern model architectures arrange tokens into grammatically fluent sequences for surface level plausibility.
-The resultant output is typically bloated, lacks contextual accuracy and fails to reflect task-specific reasoning.
-Because the sender lacks the knowledge to spot these flaws, they submit AI generated deliverables as their own work.
-When the recipient reviews the output, it may look correct at first glance.
-Even with sophisticated human revision, Workslop reveals its true nature when someone attempts to put it into action.
-For example, the following infographic implies the recipient could gain some new insight without providing any real content.
-
-\includegraphics[width=0.9\textwidth]{ai_infographic.png}
-
-\small{Graphic by konasense \cite{konasense}}
-
-\small{\textit{Above: Modern LLM's can only recycle existing information, and it's cheaper to remix the user's own prompt instead of adding value.}
-}
-}
+\item{ \raggedright
 \subsection*{Deferred Effort}
 \raggedright
 Tech companies advertise lower marginal cost for producing deliverables but ignore the diminishing returns.
-Both senders and recipients of AI generated deliverables experience increased mental load. \cite{ai_slop_article}
+Both senders and recipients of AI generated deliverables experience increased mental load \cite{ai_slop_article}.
 Prompting is a time-consuming, mentally taxing process.
 The recipient becomes an unwitting ``Quality Control'' committee.
 Instead of building upon their peer's work, an employee must take time to review it for accuracy.
-Cornelia Walther describes this phenomenon in her article ``AI Workslop: When Productivity Becomes Someone Else's Problem'' for Knowledge at Wharton. \cite{wharton}
+Cornelia Walther describes this phenomenon in her article ``AI Workslop: When Productivity Becomes Someone Else's Problem'' for Knowledge at Wharton \cite{wharton}.
 \subsection*{Cognitive Debt}
 \raggedright
 Also called Decision Fatigue. A natural consequence of condensing weeks of reasoning into a few hours of AI prompting.
 \subsection*{AI Psychosis}
 \raggedright
-A state of being in which the user genuinely believes they are accomplishing some great endeavor via AI prompting.
-
+AI psychosis is a state in which a user believes they are accomplishing major work simply by prompting an AI tool.
+}
 \end{itemize}
-\section*{Conclusion}
+\section*{Closing Perspective}
 Algorithms trained on human behavior amplify that our tendency to take the path of least resistance.
-Although AI is not designed to replace human effort, users who misunderstand its purpose often treat it as a shortcut.
-The initial elation at successfully passing off AI-generated workslop eventually gives way to reduced self-confidence and skill stagnation.
+% Although AI is not designed to replace human effort, users who misunderstand its purpose often treat it as a shortcut.
+AI cannot replace human effort, yet users who misunderstand its design often treat it as a shortcut. The initial elation at passing off workslop fades quickly. Over time, improper use of AI causes lower self-confidence and lack of personal skill development.
 
 % --- REFERENCES ---
-\begin{small}
-    \printbibliography
-\end{small}
-
+% \begin{small}
+    % \printbibliography
+% \end{small}
+\printbibliography
 \end{document}
 
