@@ -36,7 +36,7 @@
 %   \finentry}
 \addbibresource{../refs.bib}
 % --- HEADINGS SPACING ---
-
+\usepackage{tabularx} % tables
 \usepackage[none]{hyphenat}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0.5em}
@@ -86,8 +86,8 @@
 \begin{minipage}[c]{1in}
     \IfFileExists{logo.jpg}
         {\includegraphics[width=\linewidth]{logo.jpg}}
-        {\IfFileExists{../../Graphics/logo.jpg}
-            {\includegraphics[width=\linewidth]{../../Graphics/logo.jpg}}
+        {\IfFileExists{../Graphics/logo.jpg}
+            {\includegraphics[width=\linewidth]{../Graphics/logo.jpg}}
             {\fbox{\parbox[c][0.75in][c]{0.75in}{\centering\footnotesize Logo}}}}
 \end{minipage}%
 \par\vspace{0.5em}
@@ -95,20 +95,53 @@
 \vspace{1em}
 
 % \section{Body Text}
-\begin{tabular}{|c|c|c|}
-    Audience & Identify your audience, their interests, and their information needs. Consider how they will access the graphic and the context in which they will use the information the graphic contains. & \\
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{0.14\textwidth}|>{\raggedright\arraybackslash}p{0.25\textwidth}|>{\raggedright\arraybackslash}X|}
+    \hline
+    Audience
 
-    Purpose & Describe what you hope to accomplish through the infographic. What are the intended outcomes for the audience as a result of reading your infographic. What will they know or be able to do? & \\
+    & Identify your audience, their interests, and their information needs. Consider how they will access the graphic and the context in which they will use the information the graphic contains.
 
-    Data Sources & The data sources I will use include... & \\
+    & My audience is office workers who use AI tools. They are interested in minimizing their workload. Their information needs are to understand appropriate use of AI to avoid workslop. The audience will access the graphic through some company-wide distribution, whether that be through a handbook or an email. They will either reference the infographic for useful steps or read it once for education.\\
+    \hline
+    Purpose
+    & Describe what you hope to accomplish through the infographic. What are the intended outcomes for the audience as a result of reading your infographic. What will they know or be able to do?
+    & I hope to prevent the dissemination of workslop as a valid product of an employee's workday. The intended outcome is human work enhanced by AI. They will know how to spot, reject, and prevent workslop.
+    \\
+    \hline
+    Data Sources
+    & The data sources I will use include...
+    & \begin{enumerate}
+    \item Bentley-Gallup Business in Society Survey 2026 Report about consumer perspective on AI generated visual aids. \cite{bentley-gallup}
+    \item The Bunker's op-ed by a graphic designer explaining the design elements that separate AI from human media.
+    \item A peer-reviewed journal article about integrity and generative AI use in the scientific field. \cite{american_scientist}
+    \item A published study of how ``weaponized'' generative AI imagery influenced the electoral process in Guatemala, Ecuador, and Honduras.
+    \item An anti-bias pick, Cornell University finding titled ``AI writing on social media is associated with greater engagement and productivity'' \cite{cornell}.
+    \end{enumerate}
+    \\
+    \hline
+\end{tabularx}
 
+\newpage
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{0.14\textwidth}|>{\raggedright\arraybackslash}p{0.25\textwidth}|>{\raggedright\arraybackslash}X|}
+    \hline
     Create Your Story & Create the story's main message, using primary points, secondary points, and details that support the graphics purpose. Consider the foundational information the audience needs in order to understand the main message. Create a conclusion or call to action - that's the main “take-away” for your readers. & \\
+    \hline
     Main Point & What is the “burning problem” your infographic will help solve for your readers? A burning problem is an urgent problem that your audience faces in their day-to-day lives or a question they want answered, for example: How can we solve the cat overpopulation problem in Canada? \\
+    \hline
+\end{tabularx}
 
+\newpage
+
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{0.14\textwidth}|>{\raggedright\arraybackslash}p{0.25\textwidth}|>{\raggedright\arraybackslash}X|}
+    \hline
     Secondary Points & What are the (2-3) supporting questions you need to answer?  Supporting questions are questions you need to answer in order to fully understand/answer the question at the heart of your burning problem. For example: How many cats are there currently in shelters? What are the best ways to prevent overpopulation? & \\
-
+    \hline
     Details & What are the (1-2) probing questions I need to answer? Probing questions help you hone in on the problem.  For example: Has the number of cats in shelters been reduced at all? How much time is being devoted to addressing cat overpopulation? & \\
-
+    \hline
+\end{tabularx}
+\newpage
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{0.14\textwidth}|>{\raggedright\arraybackslash}p{0.25\textwidth}|>{\raggedright\arraybackslash}X|}
+    \hline
     Goal & Determine your main communication goal for this infographic. Do you need to:
 
 Provide a quick overview of…something (object, idea, system, etc.)
@@ -118,13 +151,14 @@ Summarize a news article, report, or long blog post
 Compare and contrast multiple options
 Raise awareness about an issue or cause
 Other? & \\
-
+    \hline
     My title (main heading) is: &  & \\
-
+    \hline
     My introduction says: &  & \\
-
-    My sections (or section headings) will be: &
-\end{tabular}
+    \hline
+    My sections (or section headings) will be: & \\
+    \hline
+\end{tabularx}
 % \section*{Formal Definition of Workslop}
 
 % \section{References}
