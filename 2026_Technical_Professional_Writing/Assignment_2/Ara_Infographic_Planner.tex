@@ -37,6 +37,12 @@
 \addbibresource{../refs.bib}
 % --- HEADINGS SPACING ---
 \usepackage{tabularx} % tables
+\usepackage{xltabular} % tables that break across pages
+
+% \setlength{\tabcolsep}{8pt}       % horizontal cell padding (default is 6pt)
+% \renewcommand{\arraystretch}{1.25} % vertical row spacing
+
+\usepackage{booktabs} % optional, for cleaner horizontal rules
 \usepackage[none]{hyphenat}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0.5em}
@@ -95,19 +101,23 @@
 \vspace{1em}
 
 % \section{Body Text}
-\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{0.14\textwidth}|>{\raggedright\arraybackslash}p{0.25\textwidth}|>{\raggedright\arraybackslash}X|}
-    \hline
+\begin{xltabular}{\textwidth}{
+    >{\raggedright\arraybackslash}p{0.14\textwidth}
+    >{\raggedright\arraybackslash}p{0.25\textwidth}
+    >{\raggedright\arraybackslash}X
+}
+    \toprule
     Audience
 
     & Identify your audience, their interests, and their information needs. Consider how they will access the graphic and the context in which they will use the information the graphic contains.
 
     & My audience is office workers who use AI tools. They are interested in minimizing their workload. Their information needs are to understand appropriate use of AI to avoid workslop. The audience will access the graphic through some company-wide distribution, whether that be through a handbook or an email. They will either reference the infographic for useful steps or read it once for education.\\
-    \hline
+    \midrule
     Purpose
     & Describe what you hope to accomplish through the infographic. What are the intended outcomes for the audience as a result of reading your infographic. What will they know or be able to do?
     & I hope to prevent the dissemination of workslop as a valid product of an employee's workday. The intended outcome is human work enhanced by AI. They will know how to spot, reject, and prevent workslop.
     \\
-    \hline
+    \midrule
     Data Sources
     & The data sources I will use include...
     & \begin{enumerate}
@@ -118,30 +128,40 @@
     \item An anti-bias pick, Cornell University finding titled ``AI writing on social media is associated with greater engagement and productivity'' \cite{cornell}.
     \end{enumerate}
     \\
-    \hline
-\end{tabularx}
+    \midrule
+    Create Your Story & Create the story's main message, using primary points, secondary points, and details that support the graphics purpose. Consider the foundational information the audience needs in order to understand the main message. Create a conclusion or call to action - that's the main “take-away” for your readers.
+    & AI tools speed up routine office work, yet unedited output creates workslop that pushes extra labor onto coworkers and erodes trust.
+    \vspace{0.4em}
 
-\newpage
-\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{0.14\textwidth}|>{\raggedright\arraybackslash}p{0.25\textwidth}|>{\raggedright\arraybackslash}X|}
-    \hline
-    Create Your Story & Create the story's main message, using primary points, secondary points, and details that support the graphics purpose. Consider the foundational information the audience needs in order to understand the main message. Create a conclusion or call to action - that's the main “take-away” for your readers. & \\
-    \hline
-    Main Point & What is the “burning problem” your infographic will help solve for your readers? A burning problem is an urgent problem that your audience faces in their day-to-day lives or a question they want answered, for example: How can we solve the cat overpopulation problem in Canada? \\
-    \hline
-\end{tabularx}
+    The infographic could define workslop and teach how to spot low-effort AI material using visual design cues \cite{bentley-gallup}.
+    \vspace{0.4em}
 
-\newpage
+    \textbf{OR} It could weigh productivity gains against integrity failure in both scientific publishing and deceptive media campaigns \cite{cornell},\cite{american_scientist}.
+    \vspace{0.4em}
 
-\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{0.14\textwidth}|>{\raggedright\arraybackslash}p{0.25\textwidth}|>{\raggedright\arraybackslash}X|}
-    \hline
-    Secondary Points & What are the (2-3) supporting questions you need to answer?  Supporting questions are questions you need to answer in order to fully understand/answer the question at the heart of your burning problem. For example: How many cats are there currently in shelters? What are the best ways to prevent overpopulation? & \\
-    \hline
-    Details & What are the (1-2) probing questions I need to answer? Probing questions help you hone in on the problem.  For example: Has the number of cats in shelters been reduced at all? How much time is being devoted to addressing cat overpopulation? & \\
-    \hline
-\end{tabularx}
-\newpage
-\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{0.14\textwidth}|>{\raggedright\arraybackslash}p{0.25\textwidth}|>{\raggedright\arraybackslash}X|}
-    \hline
+    \textbf{OR} It could give employees a short review workflow to spot, reject, and prevent workslop.
+    \vspace{0.4em}
+
+    \textbf{Call to action:} Always treat AI output as a rough draft and submit only the work you can stand behind.
+    \\
+    \midrule
+    Main Point & What is the “burning problem” your infographic will help solve for your readers? A burning problem is an urgent problem that your audience faces in their day-to-day lives or a question they want answered.
+    & \textbf{Burning Question:} How can office workers use AI tools to reduce their workload without producing or passing along workslop? \par\vspace{0.4em} \textbf{Answer:} Workers must treat AI output as an unfinished draft and apply a quick human check for accuracy, visual quality, and substance before sharing it.
+    \\
+    \midrule
+    Secondary Points & What are the (2-3) supporting questions you need to answer?  Supporting questions are questions you need to answer in order to fully understand/answer the question at the heart of your burning problem. For example: How many cats are there currently in shelters? What are the best ways to prevent overpopulation?
+    & \begin{enumerate}
+    \item What visual, structural, and factual tells separate workslop from human-reviewed work?
+    \item How does unedited AI output damage workplace trust, credibility, and downstream productivity?
+    \item What review steps turn raw AI drafts into reliable, human-enhanced deliverables?
+    \end{enumerate} \\
+    \midrule
+    Details & What are the (1-2) probing questions I need to answer? Probing questions help you hone in on the problem.  For example: Has the number of cats in shelters been reduced at all? How much time is being devoted to addressing cat overpopulation?
+    & \begin{enumerate}
+    \item Where does AI genuinely improve engagement and output, and where does it cross into misleading or low-value filler?
+    \item How do consumers and colleagues react when they detect unedited AI text or imagery in professional work?
+    \end{enumerate} \\
+    \midrule
     Goal & Determine your main communication goal for this infographic. Do you need to:
 
 Provide a quick overview of…something (object, idea, system, etc.)
@@ -150,19 +170,21 @@ Display research data or survey results
 Summarize a news article, report, or long blog post
 Compare and contrast multiple options
 Raise awareness about an issue or cause
-Other? & \\
-    \hline
-    My title (main heading) is: &  & \\
-    \hline
-    My introduction says: &  & \\
-    \hline
-    My sections (or section headings) will be: & \\
-    \hline
-\end{tabularx}
+Other?
+& Still deciding between: ``Compare and contrast multiple options'' vs.
+``Raise awareness about an issue or cause''
+\\
+    \midrule
+    My title (main heading) is: &  & Still Under Review \\
+    \midrule
+    My introduction says: &  & Still Under Review \\
+    \midrule
+    My sections (or section headings) will be: & & Still Under Review \\
+    \bottomrule
+\end{xltabular}
 % \section*{Formal Definition of Workslop}
 
 % \section{References}
-% \printbibliography
+\printbibliography
 
 \end{document}
-
