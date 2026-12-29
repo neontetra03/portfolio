@@ -112,14 +112,14 @@ There is a distinction between technically focused AI tools used for data manage
     \raggedright
     \vspace{0em}
 \subsection*{Output as Tokens}
-Computational algorithms process a user's prompt and generate tokens as output. Since a computer cannot read, the system converts each word into a token (a unique numerical vector). % Shorter sentences \cite{textbook_ch5_4}
-The algorithm filters these tokens through mathematical functions and logic trees to compare the prompt against its training data.
+Every interaction with a chat based LLM (an agent) initiates an episode. The agent is attempting to learn about the environment from the user's input. The episodic memory is only temporary, unless the user takes actions to preserve it as procedural memory.Computational algorithms process a user's prompt and generate tokens as output. Since a computer cannot read, the system converts each word into a token (a unique numerical vector). % Shorter sentences \cite{textbook_ch5_4}
+The algorithm filters these tokens through mathematical states (the training policy) and chooses probabilistic logic actions. As the user continues prompting after each response, the algorithm re-ranks the token weights to improve candidate generation until the context window fills up. Users are often unaware of their own part in guiding the algorithm's response.
 % After processing, these tokens appear in the end product as a paragraph of words, a visual image, a program, a spreadsheet, or any variety of bytes.
 \vspace{1em}
 
-The output is a statistically probable string of tokens without genuine meaning.
+In traditional machine learning, inference based output is a statistically probable string of tokens without genuine meaning.
 
-Great for a spreadsheet, terrible for actionable communication. % Comparing to familiar things \cite{textbook_ch5_4}
+Great for generating a spreadsheet of unlabelled examples, terrible for actionable communication based on the LLM's inferred labels. % Comparing to familiar things \cite{textbook_ch5_4}
 \end{minipage}\hfill
 \begin{minipage}[t]{0.45\textwidth}
     \vspace{0em}
@@ -165,6 +165,12 @@ Also called Decision Fatigue. A natural consequence of condensing weeks of reaso
 \subsection*{AI Psychosis}
 \raggedright
 AI psychosis is a state in which a user believes they are accomplishing major work simply by prompting an AI tool.
+\subsection*{Retrieval-Augmented Generation (RAG)}
+\raggedright
+Providing an LLM algorithm with access to a database to fact-check responses. First, the program retrieves relevant data then appends it to the user's prompt. Finally, the LLM creates a summary based on the combined information. This is why AI output often seems to restate the prompt instead of creating a new response.
+\subsection*{Coverage Bias}
+\raggedright
+Accessing publically available information about competitor metrics to infer inaccurate recommendations without disclosing the leakage. Leakage occurs when AI introduces information from outside the environment into a response set. This has legal consequences even if the user is unaware of it.
 }
 \end{itemize}
 \section*{Closing Perspective}
